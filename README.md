@@ -11,4 +11,6 @@ Developed as part of the curriculum for [The Odin Project](https://theodinprojec
 - **Quote Section:** Dedicated section featuring a quotation.
 - **Call to Action:** Sign-up section encouraging user interaction.
 
+#
+
 Hosted at [dylanmoore.uk](https://landing.dylanmoore.uk/)
